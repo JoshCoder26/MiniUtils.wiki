@@ -1,4 +1,4 @@
-Here you can find functions you could use to get the full potential out of MiniUtils!
+`h`Here you can find functions you could use to get the full potential out of MiniUtils!
 ### Functions of MiniEditor
 All of the functions and features are found when opening it (with a file of course)
 ### Functions of MiniMath
